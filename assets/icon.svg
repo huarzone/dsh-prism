@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Prism · 分光灯塔</title>
+  <defs>
+    <clipPath id="tile"><path d="M33 1H95Q127 1 127 33V95Q127 127 95 127H33Q1 127 1 95V33Q1 1 33 1Z"/></clipPath>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#142e50"/><stop offset="1" stop-color="#498ba6"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path fill="url(#sky)" d="M0 0H128V100H0Z"/>
+    <path fill="#fff2bf" d="M10 31C20 35 31 27 27 14 44 27 24 48 10 31Z"/>
+    <path fill="#ffefb6" d="M87 8Q88 14 93 15 87 16 86 22 85 16 80 15 86 14 87 8Z"/>
+    <circle cx="104" cy="12" r="1.4" fill="#fff4dc"/>
+    <circle cx="12" cy="50" r="1.1" fill="#fff4dc"/>
+    <path fill="#8ee6d2" d="M57 35 129 14V67L57 45Z"/>
+    <path fill="#ffe291" d="M57 38 129 30V67L57 45Z"/>
+    <path fill="#ff8852" d="M57 41 129 48V67L57 45Z"/>
+    <path fill="#9dbecb" d="M0 58Q3 56 9 56Q17 45 28 56L36 59H0Z"/>
+    <path fill="#306578" d="M0 78 11 69 22 68 39 74 51 84 72 80Q80 77 86 75T99 73L111 68 128 70V91H0Z"/>
+    <path fill="#1a485d" d="M0 69 15 76 38 77 80 88 100 79 117 76 128 71V94H0Z"/>
+    <path fill="#358996" d="M0 86Q64 83 128 85V129H0Z"/>
+    <path fill="#ffdb89" d="m77 89 38-1-12 3-32-1m7 5 20-1-6 3H76Z"/>
+    <path fill="#fef1ce" d="M41 48 66 47 79 104H28Z"/>
+    <path fill="#9cc1bd" d="M41 48 49 48 44 101H28Z"/>
+    <path fill="#e95034" d="M39 56Q52 58 68 55L71 68Q53 71 36 69ZM33 81Q50 84 74 81L77 92Q56 95 30 92Z"/>
+    <path fill="#ab3733" d="M39 56 48 57 47 70 36 69ZM33 81 46 82 45 94 30 92Z"/>
+    <path fill="#122f46" d="M52 78V74Q56 70 60 74V78ZM52 99V93Q56 87 60 93V99Z"/>
+    <path fill="#152e47" d="M40 31H68L67 48H40Z"/>
+    <path fill="#ffb936" d="M44 32 64 31 64 46H43Z"/>
+    <path fill="#fffad4" d="M48 33 62 32 62 45H48Z"/>
+    <path fill="#152e47" d="M32 45Q54 47 75 45L73 50Q51 54 34 50Z"/>
+    <path fill="#ffcc6d" d="M52 19V9H55V19Z"/>
+    <path fill="#f15a32" d="M34 32Q46 26 53 15 62 26 74 31L73 33H34Z"/>
+    <path fill="#b6362d" d="M34 32Q46 26 53 15L47 32Z"/>
+    <path fill="#f99c52" d="M53 15Q62 26 74 31L62 32Z"/>
+    <path fill="#142f45" d="M0 101 10 95 17 88 28 90 31 95Q44 100 61 97L74 94 90 99 105 110 0 119Z"/>
+    <path fill="#12516a" d="M0 111Q9 98 23 102T42 109Q60 118 77 107 107 90 128 96V128H0Z"/>
+    <path fill="#70cfc0" d="M0 100Q15 94 34 104T79 105Q111 88 132 96V107Q111 100 85 111 57 123 33 110 15 100 0 107Z"/>
+    <path fill="#fff1c9" d="M78 106Q108 87 132 94V99Q106 95 78 106ZM0 100Q19 93 40 108 16 99 0 105Z"/>
+    <path fill="#278899" d="M24 117Q44 126 66 121T101 111Q111 108 132 112V129H2Z"/>
+  </g>
+</svg>

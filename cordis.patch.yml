@@ -1,0 +1,4 @@
+# Prism 只注册自身，官方功能由宿主和用户原有配置决定。
+- insert:
+    - id: dsh-prism
+      name: dsh-prism

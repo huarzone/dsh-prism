@@ -1,0 +1,12 @@
+node_modules/
+.artifacts/
+/dist/
+/.prism-build-*/
+*.tgz
+.env
+.env.*
+.npmrc
+.dsh/
+.credentials.y*ml
+__pycache__/
+*.log

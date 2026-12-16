@@ -1,0 +1,101 @@
+{
+  "name": "dsh-prism",
+  "version": "0.2.9",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "description": "DSH Prism · 模型用量、延迟与重试分析，以及界面定制。",
+  "icon": "./assets/icon.png",
+  "engines": {
+    "node": ">=24.14.0",
+    "dsh": "0.2.1-rc.5 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./client": "./dist/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/index.mjs",
+    "dist/settings/server.mjs",
+    "dist/settings/model.cjs",
+    "dist/settings/image.mjs",
+    "dist/usage/server.mjs",
+    "dist/client.js",
+    "assets/icon.png",
+    "assets/avatars/sailor.webp",
+    "assets/avatars/fox.webp",
+    "assets/avatars/whale.webp",
+    "assets/avatars/penguin.webp",
+    "assets/avatars/bear.webp",
+    "assets/avatars/rabbit.webp",
+    "assets/avatars/owl.webp",
+    "assets/avatars/puffin.webp",
+    "assets/avatars/lighthouse.webp",
+    "assets/avatars/sail.webp",
+    "assets/avatars/balloon.webp",
+    "assets/avatars/observatory.webp",
+    "assets/avatars/meadow.webp",
+    "assets/avatars/cabin.webp",
+    "assets/avatars/summit.webp",
+    "assets/avatars/coffee.webp",
+    "assets/avatars/crane.webp",
+    "assets/avatars/ribbon.webp",
+    "assets/avatars/pinwheel.webp",
+    "assets/avatars/shard.webp",
+    "assets/avatars/pleat.webp",
+    "assets/avatars/wave.webp",
+    "assets/avatars/moth.webp",
+    "assets/avatars/eclipse.webp",
+    "assets/usage/lake-light.webp",
+    "assets/usage/lake-dark.webp",
+    "assets/backgrounds/whale.thumb.webp",
+    "assets/backgrounds/paper-lake.webp",
+    "assets/backgrounds/paper-lake.thumb.webp",
+    "assets/backgrounds/rain-port.webp",
+    "assets/backgrounds/rain-port.thumb.webp",
+    "assets/backgrounds/sky-isles.webp",
+    "assets/backgrounds/sky-isles.thumb.webp",
+    "assets/backgrounds/pear-cove.webp",
+    "assets/backgrounds/pear-cove.thumb.webp",
+    "assets/backgrounds/snow-line.webp",
+    "assets/backgrounds/snow-line.thumb.webp",
+    "assets/backgrounds/tidal-song.webp",
+    "assets/backgrounds/tidal-song.thumb.webp",
+    "assets/backgrounds/dawn-karst.webp",
+    "assets/backgrounds/dawn-karst.thumb.webp",
+    "assets/backgrounds/observatory.webp",
+    "assets/backgrounds/observatory.thumb.webp",
+    "cordis.patch.yml"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mts",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test tests/*.test.mts",
+    "typecheck:tests": "tsc -p tsconfig.tests.json",
+    "check": "npm run build && npm run typecheck && npm run typecheck:tests && node --test tests/*.test.mts"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "paths": { "dsh-prism": ["./src/index.mts"] },
+    "rootDirs": ["./src", "./dist"]
+  },
+  "include": ["src/**/*", "scripts/**/*.mts", "tests/**/*.mts", "tests/**/*.d.ts"]
+}
