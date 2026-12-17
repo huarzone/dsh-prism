@@ -99,9 +99,12 @@ test('plugin manager icon is a packaged square PNG', async () => {
   assert.equal(icon.readUInt32BE(16), icon.readUInt32BE(20));
 });
 
-test('package admits the new DSH release and retains support for the rollback release', () => {
-  const releases = pkg.engines.dsh.split(' || ');
-  for (const version of ['0.2.1-rc.5', '0.2.2-rc.4', '0.3.0-rc.2']) assert.ok(releases.includes(version));
+test('manifest and lock bound each DSH release line at the first supported RC', () => {
+  // DSH 判定时包含预发布版；上界用 -0，避免提前放行下一条版本线的 alpha 和 RC。
+  assert.deepEqual(pkg.engines.dsh.split(' || '), [
+    '>=0.2.1-rc.5 <0.3.0-0',
+    '>=0.3.0-rc.2 <0.4.0-0',
+  ]);
   assert.equal(pkg.engines.dsh, lock.packages[''].engines.dsh);
 });
 

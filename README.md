@@ -20,6 +20,8 @@
 
 ## 安装
 
+支持 DSH `0.2.x`（从 `0.2.1-rc.5` 起）和 `0.3.x`（从 `0.3.0-rc.2` 起）。同一版本线内更新 DSH，无需逐个版本调整插件声明。
+
 ### 📦 直接下载（推荐）
 
 [下载最新版 dsh-prism.tgz](https://github.com/huarzone/dsh-prism/releases/latest/download/dsh-prism.tgz) · [历史版本](https://github.com/huarzone/dsh-prism/releases)
@@ -28,18 +30,20 @@
 
 ### 🤖 让 DSH 安装
 
+在 DSH **标准模式**下发送：
+
 > 帮我从 GitHub 仓库 `huarzone/dsh-prism` 的最新 Release 下载 `dsh-prism.tgz`，在当前 DSH 配置中安装并启用。
 
 ### 🛠️ 从源码手动安装
 
-先装好 **DeepSeek Harness（DSH）**，确认终端能运行 `dsh`、`npm` 和 `pnpm`。以下步骤已在 DSH `0.3.0-rc.2`、Node.js `24.24.0` 上验证通过。[其他兼容版本](package.json)见 `engines`。
+先装好 **DeepSeek Harness（DSH）**，确认终端能运行 `dsh`、`npm` 和 `pnpm`。Node.js 需同时满足 [Prism](package.json) 和所用 DSH 版本的要求。
 
 下载并解压源码，在项目目录运行：
 
 ```sh
 npm ci
 npm pack
-dsh plugin --profile web add ./dsh-prism-0.2.9.tgz
+dsh plugin --profile web add ./dsh-prism-0.2.10.tgz
 ```
 
 ## 许可
