@@ -43,7 +43,7 @@
 ```sh
 npm ci
 npm pack
-dsh plugin --profile web add ./dsh-prism-0.2.10.tgz
+dsh plugin --profile web add ./dsh-prism-0.2.11.tgz
 ```
 
 ## 许可
