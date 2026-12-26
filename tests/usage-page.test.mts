@@ -332,6 +332,10 @@ test('single-page styles preserve responsive, reduced-motion and reduced-transpa
   assert.match(usageStyles, /prefers-reduced-motion/);
   assert.match(usageStyles, /prefers-reduced-transparency/);
   assert.match(usageStyles, /grid-template-rows:repeat\(7/);
+  const selected = usageStyles.match(/\.prism-usage-page button\[aria-pressed=true\]\{([^}]+)\}/)![1];
+  assert.match(selected, /font-weight:600/);
+  assert.match(selected, /background:[^;]*var\(--prism-usage-surface\)/);
+  assert.doesNotMatch(selected, /box-shadow|underline|transparent/);
   assert.match(usageStyles, /\.prism-usage-area-legend button\[aria-pressed=false\]/);
   assert.doesNotMatch(usageStyles, /\.prism-usage-legend button\[aria-pressed=false\]/, 'unselected model highlights are not hidden series');
   assert.match(usageStyles, /\.prism-usage-matrix tbody th\{position:static/);

@@ -49,8 +49,7 @@ export const usageStyles = `
 .prism-usage-page .prism-usage-btn,.prism-usage-seg button,.prism-pager button{font-size:12px;white-space:nowrap;color:var(--prism-muted);padding:6px 8px}
 .prism-usage-page .prism-usage-btn,.prism-pager button{border:1px solid var(--prism-usage-line);border-radius:5px;color:var(--prism-ink)}
 .prism-usage-seg button{border-radius:4px;min-height:30px}
-.prism-usage-seg button[aria-pressed=true]{color:var(--prism-blue);font-weight:600;background:color-mix(in srgb,var(--prism-wash) 16%,transparent);box-shadow:inset 0 -2px var(--prism-blue)}
-.prism-usage-seg button:hover,.prism-usage-jumps a:hover{color:var(--prism-blue);text-decoration:underline;text-underline-offset:4px}
+.prism-usage-seg button:not([aria-pressed=true]):hover,.prism-usage-jumps a:hover{color:var(--prism-blue);text-decoration:underline;text-underline-offset:4px}
 .prism-usage-jumps{display:flex;flex-wrap:wrap;gap:4px 17px;font-size:12px}
 .prism-usage-jumps a{color:var(--prism-muted);text-decoration:none;line-height:26px}
 .prism-readout span:last-child{margin-left:auto}
@@ -152,7 +151,6 @@ export const usageStyles = `
 .prism-history{border-top:1px solid var(--prism-usage-line);margin-bottom:20px}
 .prism-history select{color:inherit;background:var(--prism-usage-surface);border:1px solid var(--prism-usage-line);border-radius:5px;padding:5px 8px;font-size:12px;max-width:min(360px,100%)}
 .prism-history .prism-usage-legend button{overflow-wrap:anywhere;max-width:100%;flex-wrap:wrap}
-.prism-history .prism-usage-legend button[aria-pressed=true]{text-decoration:underline;text-underline-offset:4px}
 .prism-usage-page .prism-usage-heat button{min-width:0;min-height:0}
 .prism-usage-token-progress{margin-top:5px}
 .prism-usage-model-legend,.prism-usage-token-legend{flex:1;display:grid;align-content:center;gap:8px;min-width:160px;margin-top:0}
@@ -162,6 +160,7 @@ export const usageStyles = `
 .prism-usage-token-progress{overflow:hidden}
 .prism-usage-area-legend button{flex-wrap:wrap;overflow-wrap:anywhere;max-width:100%}
 .prism-usage-linked-row[data-active=true] td,.prism-usage-legend-button[data-active=true]{background:var(--dsw-alias-interactive-bg-hover-solid)}
+.prism-usage-page button[aria-pressed=true]{color:var(--prism-blue);font-weight:600;background:color-mix(in srgb,var(--prism-wash) 16%,var(--prism-usage-surface))}
 .prism-usage-legend .prism-usage-swatch-line{width:16px;height:0;border-top:2px dashed var(--c);border-radius:0;background:transparent;vertical-align:middle}
 .prism-usage-ribbon-rows{min-width:0}.prism-usage-ribbon-row{min-width:0;border-bottom:1px solid var(--prism-usage-line);padding-left:10px}
 .prism-usage-ribbon-row .prism-usage-clip{display:block;max-width:100%;font-size:12px;font-weight:600}
